@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/compliance-framework/plugin-http-collector/compare/v0.2.3...v0.2.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update security fixes (gomod) [security] ([#32](https://github.com/compliance-framework/plugin-http-collector/issues/32)) ([8419b86](https://github.com/compliance-framework/plugin-http-collector/commit/8419b86a8c8b7297c289396805e053a368843924))
+
 ## [0.2.3](https://github.com/compliance-framework/plugin-http-collector/compare/v0.2.2...v0.2.3) (2026-12-02)
 
 
